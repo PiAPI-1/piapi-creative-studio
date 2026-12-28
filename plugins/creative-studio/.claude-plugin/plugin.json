@@ -1,0 +1,24 @@
+{
+  "name": "piapi-creative-studio",
+  "version": "0.4.0",
+  "description": "Create free branded posts, stories and banners from your own photos. Save copy and layout settings in PiAPI, then export PNG, ZIP or PDF in your browser.",
+  "author": {
+    "name": "PiAPI",
+    "email": "contact@piapi.ai",
+    "url": "https://piapi.ai"
+  },
+  "homepage": "https://piapi.ai/mcp/layouts",
+  "repository": "https://github.com/PiAPI-1/piapi-creative-studio",
+  "documentationUrl": "https://github.com/PiAPI-1/piapi-creative-studio/blob/main/plugins/creative-studio/README.md",
+  "supportUrl": "https://github.com/PiAPI-1/piapi-creative-studio/blob/main/plugins/creative-studio/README.md#support",
+  "privacyPolicyUrl": "https://piapi.ai/privacy-policy",
+  "termsOfServiceUrl": "https://piapi.ai/terms-and-conditions",
+  "keywords": [
+    "layout",
+    "brand",
+    "typography"
+  ],
+  "displayName": "PiAPI Creative Studio",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT"
+}

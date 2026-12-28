@@ -1,0 +1,18 @@
+{
+  "name": "piapi-layouts",
+  "owner": {
+    "name": "PiAPI",
+    "email": "contact@piapi.ai"
+  },
+  "plugins": [
+    {
+      "name": "piapi-creative-studio",
+      "source": "./plugins/creative-studio",
+      "description": "Create free branded posts, stories and banners from your own photos. Save copy and layout settings in PiAPI, then export PNG, ZIP or PDF in your browser.",
+      "author": {
+        "name": "PiAPI"
+      }
+    }
+  ],
+  "description": "PiAPI Creative Studio for branded layouts using your own pictures."
+}
